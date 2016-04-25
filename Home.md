@@ -2,7 +2,7 @@ Welcome to the dfid-transition wiki! This wiki contains user research and techni
 
 Things you can find here:
 
-* [[User Research]]
+* [[User Research Findings|User Research]]
 
 ---
 
