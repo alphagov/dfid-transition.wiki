@@ -6,3 +6,7 @@ Things you can find here:
 * [[Creating a New Finder]]
 * [[Adding new field types for Rummager|AddingRummagerFieldTypes]]
 * [[Content Schemas and Examples|ContentSchemasAndExamples]]
+
+---
+
+* [[UserResearch]]
