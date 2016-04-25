@@ -60,7 +60,8 @@ end
 ```
 
 ## Define a new document type
-TODO: What does this enable more specifically?
+
+This enables the menu item for the DFID Research Outputs via the [`FormatStruct`](https://github.com/alphagov/specialist-publisher-rebuild/blob/master/app/controllers/application_controller.rb#L32).
 
 Within `app/controllers/application_controller.rb`
 ```
