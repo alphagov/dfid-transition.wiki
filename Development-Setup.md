@@ -91,8 +91,6 @@ The [full list](https://github.gds/gds/development/blame/master/Pinfile) of othe
 NB. Sometimes the VM processes don't terminate and it leaves zombie processes.
 It seems a good to always prepend this.
 
-NBB. We have found we needed to include `search-admin` in order to make simple get requests to the Finder front end: `http://finder-frontend.dev.gov.uk/cma-cases` as there were 502 errors.
-
 You should now have these urls available to you:
 * http://specialist-publisher-rebuild.dev.gov.uk
 * http://finder-frontend.dev.gov.uk/cma-cases
