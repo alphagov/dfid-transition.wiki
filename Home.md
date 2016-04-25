@@ -1,4 +1,4 @@
-Welcome to the dfid-transition wiki!
+Welcome to the dfid-transition wiki! This wiki contains user research and technical discovery findings for the transition of DFID research outputs to GOV.UK.
 
 Things you can find here:
 
