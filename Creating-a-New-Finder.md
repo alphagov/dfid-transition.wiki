@@ -61,7 +61,7 @@ end
 
 ## Define a new document type
 
-This enables the menu item for the DFID Research Outputs via the [`FormatStruct`](https://github.com/alphagov/specialist-publisher-rebuild/blob/master/app/controllers/application_controller.rb#L32).
+This enables the menu item for the DFID Research Outputs under 'Finders' via the [`FormatStruct`](https://github.com/alphagov/specialist-publisher-rebuild/blob/master/app/controllers/application_controller.rb#L32).
 
 Within `app/controllers/application_controller.rb`
 ```
