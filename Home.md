@@ -4,3 +4,4 @@ Things you can find here:
 
 * [[Development Setup]]
 * [[Creating a New Finder]]
+* [[Adding new field types for Rummager|AddingRummagerFieldTypes]]
