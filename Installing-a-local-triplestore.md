@@ -5,5 +5,8 @@ Instead, we've been experimenting with a local installation of [Apache Jena/Fuse
 ```bash
 brew install fuseki
 fuseki-server --update --mem /ds
-find ~/Downloads/R4DOutputsData\ 2 | xargs -I {} s-put http://localhost:3030/ds/data r4d {}
+curl http://r4d.dfid.gov.uk/RDF/R4DOutputsData.zip > ~/Downloads/R4DOutputsData.zip
+cd ~/Downloads
+unzip R4DOutputsData.zip
+find R4DOutputsData/ | xargs -I {} s-put http://localhost:3030/ds/data r4d {}
 ```
