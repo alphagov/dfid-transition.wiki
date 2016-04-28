@@ -89,6 +89,6 @@ Within `app/views/metadata_fields/_dfid_research_outputs.html.erb`
 When we add a new document with a new type of finder to Specialist Publisher our current understanding is that we need to manually push this to both the Publisher API and to Rummager using rake tasks. This allows the new content to appear in the finder.
 
 ```
-$ vagrant@development:/var/apps/specialist-publisher-rebuild$ bundle exec rake rummager:publish_finders /
+$ vagrant@development:/var/apps/specialist-publisher-rebuild$ bundle exec rake rummager:publish_finders \
  && bundle exec rake publishing_api:publish_finders
 ```
