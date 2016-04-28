@@ -11,3 +11,9 @@ Things you can find here:
 * [[Adding new field types for Rummager|AddingRummagerFieldTypes]]
 * [[Content Schemas and Examples|ContentSchemasAndExamples]]
 
+---
+
+## Options for importing
+
+* [[Installing a local triplestore]]
+
