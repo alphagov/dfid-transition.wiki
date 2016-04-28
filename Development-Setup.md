@@ -43,20 +43,20 @@ and start the VM
 
 Clone all of the dependencies to your host machine:
 ```bash
-git clone git@github.com:alphagov/asset-manager.git /
-git clone git@github.com:alphagov/content-store.git /
-git clone git@github.com:alphagov/development.git /
-git clone git@github.com:alphagov/email-alert-api.git /
-git clone git@github.com:alphagov/finder-frontend.git /
-git clone git@github.com:alphagov/govuk-content-schemas.git /
-git clone git@github.com:alphagov/govuk-puppet.git /
-git clone git@github.com:alphagov/govuk_content_api.git /
-git clone git@github.com:alphagov/imminence.git /
-git clone git@github.com:alphagov/publishing-api.git /
-git clone git@github.com:alphagov/router-api.git /
-git clone git@github.com:alphagov/rummager.git /
-git clone git@github.com:alphagov/specialist-frontend.git /
-git clone git@github.com:alphagov/specialist-publisher-rebuild.git /
+git clone git@github.com:alphagov/asset-manager.git \
+git clone git@github.com:alphagov/content-store.git \
+git clone git@github.com:alphagov/development.git \
+git clone git@github.com:alphagov/email-alert-api.git \
+git clone git@github.com:alphagov/finder-frontend.git \
+git clone git@github.com:alphagov/govuk-content-schemas.git \
+git clone git@github.com:alphagov/govuk-puppet.git \
+git clone git@github.com:alphagov/govuk_content_api.git \
+git clone git@github.com:alphagov/imminence.git \
+git clone git@github.com:alphagov/publishing-api.git \
+git clone git@github.com:alphagov/router-api.git \
+git clone git@github.com:alphagov/rummager.git \
+git clone git@github.com:alphagov/specialist-frontend.git \
+git clone git@github.com:alphagov/specialist-publisher-rebuild.git \
 git clone git@github.com:alphagov/static.git
 ```
 
@@ -70,7 +70,7 @@ $ vagrant@development:/var/govuk/development$ ./update-bundler.sh
 Set up Special Publishers database so you can log in and make stuff:
 * Make sure you're up to date master on your local specialist-publisher-rebuild
 ```
-$ vagrant@development:/var/govuk/development$ govuk_setenv /
+$ vagrant@development:/var/govuk/development$ govuk_setenv \
   specialist-publisher-rebuild bundle exec rake db:seed
 ```
 
@@ -82,7 +82,7 @@ $ vagrant@development:/var/govuk/development$ bundle
 
 You should then be able to run:
 ```
-$ vagrant@development:/var/govuk/development$ killall ruby; /
+$ vagrant@development:/var/govuk/development$ killall ruby; \
   bowl specialist-publisher-rebuild specialist-frontend finder-frontend
 ```
 
@@ -130,7 +130,7 @@ Sometimes Mongo becomes unhappy, perhaps due to restarts, not sure.
 
 Removing `mongo.lock` file is advised fix:
 ```
-$ vagrant@development:/$ sudo rm /var/lib/mongodb/mongod.lock && /
-  sudo service mongodb start  /
+$ vagrant@development:/$ sudo rm /var/lib/mongodb/mongod.lock && \
+  sudo service mongodb start  \
   sudo service mongodb status
 ```
