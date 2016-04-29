@@ -17,3 +17,7 @@ Things you can find here:
 
 * [[Installing a local triplestore]]
 
+---
+
+## Issues & workarounds
+* [[Issues]]
