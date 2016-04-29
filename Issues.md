@@ -19,6 +19,25 @@ When adding new facets to a finder we need to reindex often and with confidence.
 
 What would be awesome is the ability to selectively index just our Finder. We did briefly look at attempting this by removing all other lines from the `mainstream.json` file in `rummager` but we started to see errors for failed reference to HMRC documents.
 
+## Rummager
+
+## Oddities
+
+When adding new field we have seen that it doesn't always automatically automatically in `finder-frontend`. The exact workaround is not obvious to us yet but these are the states and actions we took to resolve it:
+
+* Start the whole stack using Bowler `vagrant@development:/var/govuk/development$ killall ruby -9; bowl specialist-frontend finder-frontend specialist-publisher-rebuild`
+* Patch the DFID schemas in both `specialist-publisher-rebuild`  and `rummager` to add country fields and values
+* Index Rummager with `RUMMAGER_INDEX=mainstream`
+* `finder-frontend` did not show the updated countries http://finder-frontend.dev.gov.uk/dfid-research-outputs
+* Index Rummager with `RUMMAGER_INDEX=all` to rule out any disparity
+* I [republished] (https://github.com/alphagov/dfid-transition/wiki/Creating-a-New-Finder#publish-this-finder-upstream) my finder using `specialist-publisher-rebuild` rake tasks
+* `finder-frontend` still did not have the new countries
+* I took `finder-frontend` out of Bowler (ensuring its dependencies were added to the Bowler command)
+* I got an application error at http://finder-frontend.dev.gov.uk/dfid-research-outputs saying that search was unable to work on other facets that were in the `specialist-publisher-rebuild` schema but not in Rummager
+* Added these facets to `rummager` by adding them to `fields` in `config/schema/document_types/dfid_research_output.json` and as standalone field types in `config/schema/field_definitions.json`
+* Reconfigured the stack to start everything with Bowler once again (maybe the restart was key)
+* Voila, countries is accurately populated
+
 ---
 
 # Creating a Finder
@@ -34,4 +53,3 @@ What would be awesome is to work on creating more formal documentation out of th
 # More
 
 * https://github.com/alphagov/dfid-transition/wiki/Development-Setup#oddities
-* https://github.com/alphagov/dfid-transition/wiki/AddingRummagerFieldTypes#oddities
