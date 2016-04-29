@@ -17,6 +17,8 @@ The workaround we found was to take advantage of the browser prompt given to us 
 
 When adding new facets to a finder we need to reindex often and with confidence. This process for indexing `mainstream` takes ~20 minutes and for `all` takes ~1 hour. 
 
+We can only find limited [notes](https://github.com/alphagov/rummager/blob/532af2c128ef2471592db2b50d5fdcd6b62f2e51/config/schema/README.md#indexes) that don't go into detail of how we might customise their use.
+
 What would be awesome is the ability to selectively index just our Finder. We did briefly look at attempting this by removing all other lines from the `mainstream.json` file in `rummager` but we started to see errors for failed reference to HMRC documents.
 
 ## Rummager
