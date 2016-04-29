@@ -21,8 +21,6 @@ What would be awesome is the ability to selectively index just our Finder. We di
 
 ## Rummager
 
-## Oddities
-
 When adding new field we have seen that it doesn't always automatically automatically in `finder-frontend`. The exact workaround is not obvious to us yet but these are the states and actions we took to resolve it:
 
 * Start the whole stack using Bowler `vagrant@development:/var/govuk/development$ killall ruby -9; bowl specialist-frontend finder-frontend specialist-publisher-rebuild`
