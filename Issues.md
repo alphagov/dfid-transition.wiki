@@ -38,6 +38,19 @@ When adding new field we have seen that it doesn't always automatically automati
 * Reconfigured the stack to start everything with Bowler once again (maybe the restart was key)
 * Voila, countries is accurately populated
 
+## Routing
+For development and testing purposes we found it difficult to use the stack as there seems to be a lack of routing between the applications.
+
+Visiting the finder to browse documents:
+http://finder-frontend.dev.gov.uk/dfid-research-outputs
+
+Clicking a link to a specialist document doesn't reroute to
+http://specialist-frontend.dev.gov.uk/dfid-research-outputs
+
+Instead the finder attempt to render but is obviously unable to
+http://finder-frontend.dev.gov.uk/dfid-research-outputs
+
+Workaround is to manually change the host in the URL.
 ---
 
 # Creating a Finder
