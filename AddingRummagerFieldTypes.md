@@ -30,7 +30,7 @@ Define the new field type for all in `config/schema/field_definitions.json`
 
 ### Search 
 
-TODO: What do these `expanded_search_result_fields` values actually provide? We suspected the intention for these was to provide the options to filter content in `finder-frontend` however that has proven false. It appears to be populating these options from the finders `allowed values` as defined within `specialist-publisher`.
+
 
 Create a new schema with your fields and optional search terms in `config/schema/document_types/dfid_research_output.json`
 
@@ -40,18 +40,7 @@ Create a new schema with your fields and optional search terms in `config/schema
     "country"
   ],
 
-  "expanded_search_result_fields": {
-    "country": [
-      {
-        "label": "United Kingdom",
-        "value": "UK"
-      },
-      {
-        "label": "Azerbaijan",
-        "value": "AZ"
-      }
-    ]
-  }
+  "expanded_search_result_fields": {}
 }
 
 ```
