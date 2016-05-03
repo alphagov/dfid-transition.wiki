@@ -39,18 +39,20 @@ When adding new field we have seen that it doesn't always automatically automati
 * Voila, countries is accurately populated
 
 ## Routing
-For development and testing purposes we found it difficult to use the stack as there seems to be a lack of routing between the applications.
+~~For development and testing purposes we found it difficult to use the stack as there seems to be a lack of routing between the applications.~~
 
-Visiting the finder to browse documents:
-http://finder-frontend.dev.gov.uk/dfid-research-outputs
+~~Visiting the finder to browse documents:
+http://finder-frontend.dev.gov.uk/dfid-research-outputs~~
 
-Clicking a link to a specialist document doesn't reroute to
-http://specialist-frontend.dev.gov.uk/dfid-research-outputs
+~~Clicking a link to a specialist document doesn't reroute to
+http://specialist-frontend.dev.gov.uk/dfid-research-outputs~~
 
-Instead the finder attempt to render but is obviously unable to
-http://finder-frontend.dev.gov.uk/dfid-research-outputs
+~~Instead the finder attempt to render but is obviously unable to
+http://finder-frontend.dev.gov.uk/dfid-research-outputs~~
 
-Workaround is to manually change the host in the URL.
+~~Workaround is to manually change the host in the URL.~~
+
+Solved by bowling `www`.
 ---
 
 # Creating a Finder
