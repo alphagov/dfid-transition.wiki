@@ -45,7 +45,9 @@ Create a new schema with your fields and optional search terms in `config/schema
 
 ```
 
-Running a rummager migration will populate the new indexes
+### Command
+
+Running a rummager will populate the new indexes
 
 ```
 $ vagrant@development:/var/apps/rummager$ RUMMAGER_INDEX=mainstream bundle exec rake rummager:migrate_index
