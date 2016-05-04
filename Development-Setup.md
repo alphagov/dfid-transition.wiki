@@ -80,6 +80,7 @@ Install Bowl binaries
 $ vagrant@development:/var/govuk/development$ bundle
 ```
 
+#### Starting with Bowler
 You should then be able to run:
 ```
 $ vagrant@development:/var/govuk/development$ killall ruby; \
