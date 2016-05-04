@@ -83,7 +83,7 @@ $ vagrant@development:/var/govuk/development$ bundle
 You should then be able to run:
 ```
 $ vagrant@development:/var/govuk/development$ killall ruby; \
-  bowl specialist-publisher-rebuild specialist-frontend finder-frontend
+  bowl specialist-publisher-rebuild specialist-frontend finder-frontend www
 ```
 
 The [full list](https://github.gds/gds/development/blame/master/Pinfile) of other processes you can start and their dependencies that are loaded.
