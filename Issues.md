@@ -56,7 +56,7 @@ http://finder-frontend.dev.gov.uk/dfid-research-outputs~~
 
 ~~Workaround is to manually change the host in the URL.~~
 
-Solved by bowling `www`.
+Eventually solved by learning to bowl with `www`.
 
 ---
 
