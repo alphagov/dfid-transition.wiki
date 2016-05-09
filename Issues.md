@@ -58,6 +58,14 @@ http://finder-frontend.dev.gov.uk/dfid-research-outputs~~
 
 Eventually solved by learning to bowl with `www`.
 
+## Dependency management
+
+Developing a new finder has required us to branch away from master on both `specialist-publisher-rebuild` and `rummager`, and with other local changes to debug apps like `finder-frontend` across the stack. The need to do this caused us to blindly break our local environments on several occasions due to our dependencies changing without us knowing.
+
+It seems the answer to this is the update all command `vagrant@development:/var/govuk/development$ ./update-all.sh` and we eventually discovered its vital role by unpicking its output. It will *only* pull the latest version of each application *if* you're on master and without local changes, both of which we had unintentionally prevented. Manually pulling and rebasing on top of master regularly we believed would be sufficient as however it timeliness is vital deployments of different applications happen all the time.
+
+Being able to lock the stack to a stable version to develop against or an introduction to how dependencies are managed would have made this easier.
+
 ---
 
 # Creating a Finder
