@@ -17,11 +17,13 @@ Presumed solved by https://github.com/alphagov/specialist-publisher-rebuild/pull
 
 ## Indexing
 
-When adding new facets to a finder we need to reindex often and with confidence. This process for indexing `mainstream` takes ~20 minutes and for `all` takes ~1 hour. 
+When modifying or adding new facets to our finder we need to reindex often and with confidence. The process for indexing `mainstream` takes ~20 minutes and for `all` takes ~1 hour and we've had to do it an awful lot, if not least to ensure that problems we were seeing were not simply caused by not reindexing a change.
 
-We can only find limited [notes](https://github.com/alphagov/rummager/blob/532af2c128ef2471592db2b50d5fdcd6b62f2e51/config/schema/README.md#indexes) that don't go into detail of how we might customise their use.
+The [notes](https://github.com/alphagov/rummager/blob/532af2c128ef2471592db2b50d5fdcd6b62f2e51/config/schema/README.md#indexes) don't go into how we might customise any behaviour.
 
-What would be awesome is the ability to selectively index just our Finder. We did briefly look at attempting this by removing all other lines from the `mainstream.json` file in `rummager` but we started to see errors for failed reference to HMRC documents.
+What would be great is the ability to selectively index or perhaps 'reindex' just our Finder's documents. We did look at attempting this by removing all other lines from the `mainstream.json` file in `rummager` but there were errors for failed reference to HMRC documents. 
+
+It appears that the replication puts 'all documents' into elastic search and with the [current behaviour](https://github.com/alphagov/rummager/blob/532af2c128ef2471592db2b50d5fdcd6b62f2e51/lib/indexer/bulk_loader.rb#L26) there's no easy way to just index a subset of those documents.
 
 ## Rummager
 
