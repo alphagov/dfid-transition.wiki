@@ -1,17 +1,19 @@
 # Development
 
 ## Bowler
-On a fresh build with a data sync we found that `specialist-publisher-rebuild` would immediately error out in development with:
+~~On a fresh build with a data sync we found that `specialist-publisher-rebuild` would immediately error out in development with:~~
 
 ```
 GDS-SSO running in mock mode and no test user found. Normally we'd load the first user in the database. Create a user in the database
 ```
 
-To help with this we [added](https://github.com/alphagov/specialist-publisher-rebuild/pull/715) automation into the seed file to make this easier but this also fails.
+~~To help with this we [added](https://github.com/alphagov/specialist-publisher-rebuild/pull/715) automation into the seed file to make this easier but this also fails.~~
 
-Bowler appears to start `specialist-publisher-rebuild` with a connection to the production Mongo database instead of development, which is curious because they are both present and appear to be identical in size? Regardless, SPR looks to be querying against the development database for a Test user but every attempt we make puts our user in production.
+~~Bowler appears to start `specialist-publisher-rebuild` with a connection to the production Mongo database instead of development, which is curious because they are both present and appear to be identical in size? Regardless, SPR looks to be querying against the development database for a Test user but every attempt we make puts our user in production.~~
 
-The workaround we found was to take advantage of the browser prompt given to us by `better_errors`. Pasting the contents of the seed file in puts our user into the correct Mongo development database and the error goes away.
+~~The workaround we found was to take advantage of the browser prompt given to us by `better_errors`. Pasting the contents of the seed file in puts our user into the correct Mongo development database and the error goes away.~~
+
+Presumed solved by https://github.com/alphagov/specialist-publisher-rebuild/pull/744
 
 ## Indexing
 
