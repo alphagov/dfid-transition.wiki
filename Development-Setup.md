@@ -83,14 +83,13 @@ $ vagrant@development:/var/govuk/development$ bundle
 #### Starting with Bowler
 You should then be able to run:
 ```
-$ vagrant@development:/var/govuk/development$ killall ruby; \
+$ vagrant@development:/var/govuk/development$ killall ruby; killall router; \
   bowl specialist-publisher-rebuild specialist-frontend finder-frontend www
 ```
 
 The [full list](https://github.gds/gds/development/blame/master/Pinfile) of other processes you can start and their dependencies that are loaded.
 
-NB. Sometimes the VM processes don't terminate and it leaves zombie processes.
-It seems a good to always prepend this.
+NB. Sometimes the VM Ruby and Go processes don't terminate and it leaves zombies. To rule it out as the cause of any issue we include both `killall router` and `killall ruby`
 
 You should now have these urls available to you:
 * http://specialist-publisher-rebuild.dev.gov.uk
