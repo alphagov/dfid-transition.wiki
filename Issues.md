@@ -13,7 +13,11 @@ GDS-SSO running in mock mode and no test user found. Normally we'd load the firs
 
 ~~The workaround we found was to take advantage of the browser prompt given to us by `better_errors`. Pasting the contents of the seed file in puts our user into the correct Mongo development database and the error goes away.~~
 
-Presumed solved by https://github.com/alphagov/specialist-publisher-rebuild/pull/744
+Database connection issue addressed in https://github.com/alphagov/specialist-publisher-rebuild/pull/744
+
+The problem remains that due to the production sync happening first and putting lots of users into our development User database, when we run seed it places our test user on top.
+
+The GDS-SSO gem will try to be helpful by [getting the first user](https://github.com/alphagov/gds-sso/blob/233b0811b5db7c8574b1b3edec02b6f03b31f9a0/README.md#use-in-development-mode) from our database to log in with, which doesn't have the correct permissions. We need to go in manually and add the correct `gds_editor` to the permissions. 
 
 ## Indexing
 
