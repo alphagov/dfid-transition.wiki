@@ -91,6 +91,6 @@ When we add a new document with a new type of finder to Specialist Publisher our
 ```
 $ vagrant@development:/var/apps/specialist-publisher-rebuild$ \
   bundle exec rake rummager:publish_finders \
-  && bundle exec rake publishing_api:publish_finders
+  && bundle exec rake publishing_api:publish_finders \
   PUBLISH_PRE_PRODUCTION_FINDERS=1
 ```
