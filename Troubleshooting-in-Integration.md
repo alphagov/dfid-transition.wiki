@@ -1,13 +1,6 @@
 ## Nothing is appearing in my list after import!
 
-It is likely that the Sidekiq processing queues are stuck. You will need to restart them on two machines. Repeat this for `search-2`:
-
-```
-ssh search-1.backend.integration
-sudo service rummager-procfile-worker restart
-```
-
-Didn't this fix it? Check the queues by:
+It is likely that the Sidekiq processing queues are stuck. Check this:
 
 ```
 ssh search-1.backend.integration
@@ -20,5 +13,14 @@ require 'config/initializers/sidekiq'
 s = Sidekiq::Stats.new
 ```
 
-And look for what might be wrong...
+If that `s` has an `:enqueued => N` (where N is any number over 0, and may be in the hundreds or thousands if the queues have been stuck for some time), you will need to restart them on two machines. Repeat this for `search-2`:
+
+```
+ssh search-1.backend.integration
+sudo service rummager-procfile-worker restart
+```
+
+Note that Rummager has a [`TimedCache`](https://github.com/alphagov/rummager/blob/master/lib/search/timed_cache.rb). You can re-run the import, but your documents won't show up until that cache expires, no matter how many `?cache-buster=for-gods-sake` you put on the URL.
+
+
 
