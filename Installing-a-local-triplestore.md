@@ -8,5 +8,5 @@ fuseki-server --update --mem /ds
 curl http://r4d.dfid.gov.uk/RDF/R4DOutputsData.zip > ~/Downloads/R4DOutputsData.zip
 cd ~/Downloads
 unzip R4DOutputsData.zip
-find R4DOutputsData/ | xargs -I {} s-put http://localhost:3030/ds/data r4d {}
+find R4DOutputsData/ | xargs -I {} s-post http://localhost:3030/ds/data r4d {}
 ```
