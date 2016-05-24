@@ -4,7 +4,7 @@ It is likely that the Sidekiq processing queues are stuck. You will need to rest
 
 ```
 ssh search-1.backend.integration
-sudo service rummager-procfile-worker restart`
+sudo service rummager-procfile-worker restart
 ```
 
 Didn't this fix it? Check the queues by:
