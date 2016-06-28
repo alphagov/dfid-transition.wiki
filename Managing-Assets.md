@@ -4,3 +4,17 @@ The asset-manager can only look after a file, its bytes, hang onto its `basename
 
 That's not all we need to hang onto, though. We also need a title for the file so that `InlineAttachment`s can display some reasonable text. In our case we don't have titles for our attachments so we'll just display the `basename` again.
 
+That means that in our `Document#to_json` we need the following form for attachments:
+
+```JSON
+    "attachments": [
+      {
+        "url": "http://assets-origin.dev.gov.uk/media/57727845759b746538000002/digital.sketch",
+        "title": "Digititle",
+        "content_type": "application/octet-stream",
+        "updated_at": "2016-06-28T13:18:35+00:00",
+        "created_at": "2016-06-28T13:18:35+00:00",
+        "content_id": "13037b3a-e32e-484f-97c9-1444d9e64c56"
+      }
+    ]
+```
