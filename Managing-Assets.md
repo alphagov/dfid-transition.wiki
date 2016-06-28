@@ -18,3 +18,5 @@ That means that in our `Document#to_json` we need the following form for attachm
       }
     ]
 ```
+
+**NB** The `content_id` herein is not, as it might appear, an ID that can be exchanged for real content in either the `asset-manager` or the `publishing-api`. Rather, it's a [freshly-minted](https://github.com/alphagov/specialist-publisher-rebuild/blob/master/app/models/attachment.rb#L17) `SecureRandom.uuid` that's used by a [`detect`](https://github.com/alphagov/specialist-publisher-rebuild/blob/master/app/models/attachment_collection.rb#L9) in order to edit an asset that exists in a pre-existing document.
