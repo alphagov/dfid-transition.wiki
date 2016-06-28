@@ -16,7 +16,7 @@ To put something into the asset manager, you call `create_asset`, passing a hash
 
 That's not all we need to hang onto, though. We also need a title for the file so that `InlineAttachment`s can display some reasonable text. In our case we don't have titles for our attachments so we'll just display the `basename` again.
 
-That means that in our `Document#to_json` we need the following form for attachments:
+That means that in our `Document#to_json` we need the following form for attachments in order to ensure [specialist-publisher-rebuild](https://github.com/alphagov/specialist-publisher-rebuild) renders things properly:
 
 ```JSON
     "attachments": [
